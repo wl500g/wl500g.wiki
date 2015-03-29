@@ -14,7 +14,8 @@
         * [Access Control](GUIWirelessAccessControl)
         * [RADIUS Settings](GUIWirelessRADIUSSetting)
         * [Advanced](GUIWirelessAdvanced)
-        * (GUIIPConfigIPv6HowTo6in4)
+    * IP Config/IPv6
+        * [6in4 Tunnel Setup](GUIIPConfigIPv6HowTo6in4)
     * USB Network Devices
         * [3G/CDMA](GUIUSBNetworkDevices3GCDMA)
         * [Wimax](GUIUSBNetworkDevicesWiMAX)
