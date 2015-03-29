@@ -1,10 +1,10 @@
 # Index #
-  * [Introduction](GUIWirelessBridge#Introduction.md)
-  * [AP Mode](GUIWirelessBridge#AP_Mode.md)
-  * [Channel](GUIWirelessBridge#Channel.md)
-  * [Connect to APs in Remote Bridge List](GUIWirelessBridge#Connect_to_APs_in_Remote_Bridge_List.md)
-  * [Allow anonymous](GUIWirelessBridge#Allow_anonymous.md)
-  * [Remote Bridge List](GUIWirelessBridge#Remote_Bridge_List.md)
+  * [Introduction](GUIWirelessBridge#Introduction)
+  * [AP Mode](GUIWirelessBridge#AP_Mode)
+  * [Channel](GUIWirelessBridge#Channel)
+  * [Connect to APs in Remote Bridge List](GUIWirelessBridge#Connect_to_APs_in_Remote_Bridge_List)
+  * [Allow anonymous](GUIWirelessBridge#Allow_anonymous)
+  * [Remote Bridge List](GUIWirelessBridge#Remote_Bridge_List)
 
 
 ---
@@ -39,7 +39,7 @@ Read more about WDS [here on Wikipedia](http://en.wikipedia.org/wiki/Wireless_Di
 
 Choose between the several modes described above here.
 
-Make sure that in the [Wireless Advanced page the "Extended Mode" is set to "AP or WDS"](GUIWirelessAdvanced#Extended_Mode.md).
+Make sure that in the [Wireless Advanced page the "Extended Mode" is set to "AP or WDS"](GUIWirelessAdvanced#Extended_Mode).
 
 
 ---
@@ -53,7 +53,7 @@ For all stations this channel must be the same!
 
 It's a good idea to set the Main station to a fixed channel as well so the other stations don't require a sudden configuration change.
 
-More information about channels? Check the [Wireless Interface page](GUIWirelessInterface#Channel.md)!
+More information about channels? Check the [Wireless Interface page](GUIWirelessInterface#Channel)!
 
 
 ---
@@ -69,7 +69,7 @@ Selecting yes will cause the switch or base station to connect to other stations
 
 # Allow anonymous #
 
-Selecting yes will cause other stations to connect to this station without being listed in the Remote Bridge List as long as the [encryption](GUIWirelessInterface#Authentication_Method.md), [channel](GUIWirelessInterface#Channel.md) and [SSID](GUIWirelessInterface#SSID.md) are the same.
+Selecting yes will cause other stations to connect to this station without being listed in the Remote Bridge List as long as the [encryption](GUIWirelessInterface#Authentication_Method), [channel](GUIWirelessInterface#Channel) and [SSID](GUIWirelessInterface#SSID) are the same.
 
 Beware of loops.
 

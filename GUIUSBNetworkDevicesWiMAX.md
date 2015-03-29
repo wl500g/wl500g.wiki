@@ -1,8 +1,8 @@
 In this menu you're able to tune up WiMAX settings.
 
 # Index #
-  * [Introduction](GUIUSBNetworkDevicesWiMAX#Introduction.md)
-  * [General parameters](GUIUSBNetworkDevicesWiMAX#General_parameters.md)
+  * [Introduction](GUIUSBNetworkDevicesWiMAX#Introduction)
+  * [General parameters](GUIUSBNetworkDevicesWiMAX#General_parameters)
 
 
 ---
@@ -28,10 +28,10 @@ Known WiMAX identifiers:
 
 ## Check connection ##
 When enabled, this setting allows periodic test of the connection by sending a series of ping packets to the ISP gateway.
-Results and time of packets circulation are displayed at page [Status & Log - WiMAX](GUIStatusLogWiMAX.md).
+Results and time of packets circulation are displayed at page [Status & Log - WiMAX](GUIStatusLogWiMAX).
 
 It's possible to add your own script **post-check-connection** to reflect connection check fails.
-Location and content rules are common and described in [UserScripts FAQ](UserScripts.md). Arguments:<br>
+Location and content rules are common and described in [UserScripts FAQ](UserScripts). Arguments:<br>
 $1 - WiMAX interface name<br>
 <br>
 <i>The default value is: No</i>

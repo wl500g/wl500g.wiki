@@ -175,7 +175,7 @@ net stop colinux
 
 ## Compilling firmware ##
 
-See [CompilingCustomFirmware](CompilingCustomFirmware.md) for details
+See [CompilingCustomFirmware](CompilingCustomFirmware) for details
 
 Sample install.sh
 

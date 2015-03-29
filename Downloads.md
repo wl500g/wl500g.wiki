@@ -1,4 +1,4 @@
-Refer [devices list](Devices.md) to find out what firmware branch will suit your device.
+Refer [devices list](Devices) to find out what firmware branch will suit your device.
 
 ## 1.9.2.7-rtn ##
 

@@ -1,22 +1,22 @@
 In this menu you're able to set basic wireless settings like: Network name and encryption settings
 
 # Index #
-  * [Introduction](GUIWirelessInterface#Introduction.md)
-  * [SSID](GUIWirelessInterface#SSID.md)
-  * [Channel](GUIWirelessInterface#Channel.md)
-    * [Channel overlapping](GUIWirelessInterface#Channel_overlapping.md)
-      * [802.11N (draft)](GUIWirelessInterface#802.11N_(draft).md)
-  * [Wireless Mode](GUIWirelessInterface#Wireless_Mode.md)
-  * [Bandwidth](GUIWirelessInterface#Bandwidth.md)
-  * [802.11n SubChannel](GUIWirelessInterface#802.11n_SubChannel.md)
-  * [Authentication Method](GUIWirelessInterface#Authentication_Method.md)
-  * [WPA Encryption](GUIWirelessInterface#WPA_Encryption.md)
-  * [WPA Pre-Shared Key](GUIWirelessInterface#WPA_Pre-Shared_Key.md)
-  * [WEP Encryption](GUIWirelessInterface#WEP_Encryption.md)
-  * [Passphrase](GUIWirelessInterface#Passphrase.md)
-  * [WEP Key X (10 or 26 hex digits)](GUIWirelessInterface#WEP_Key_X_(10_or_26_hex_digits).md)
-  * [Key Index](GUIWirelessInterface#Key_Index.md)
-  * [Network Key Rotation Interval](GUIWirelessInterface#Network_Key_Rotation_Interval.md)
+  * [Introduction](GUIWirelessInterface#Introduction)
+  * [SSID](GUIWirelessInterface#SSID)
+  * [Channel](GUIWirelessInterface#Channel)
+    * [Channel overlapping](GUIWirelessInterface#Channel_overlapping)
+      * [802.11N (draft)](GUIWirelessInterface#802.11N_(draft))
+  * [Wireless Mode](GUIWirelessInterface#Wireless_Mode)
+  * [Bandwidth](GUIWirelessInterface#Bandwidth)
+  * [802.11n SubChannel](GUIWirelessInterface#802.11n_SubChannel)
+  * [Authentication Method](GUIWirelessInterface#Authentication_Method)
+  * [WPA Encryption](GUIWirelessInterface#WPA_Encryption)
+  * [WPA Pre-Shared Key](GUIWirelessInterface#WPA_Pre-Shared_Key)
+  * [WEP Encryption](GUIWirelessInterface#WEP_Encryption)
+  * [Passphrase](GUIWirelessInterface#Passphrase)
+  * [WEP Key X (10 or 26 hex digits)](GUIWirelessInterface#WEP_Key_X_(10_or_26_hex_digits))
+  * [Key Index](GUIWirelessInterface#Key_Index)
+  * [Network Key Rotation Interval](GUIWirelessInterface#Network_Key_Rotation_Interval)
 
 
 ---

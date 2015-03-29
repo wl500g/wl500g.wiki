@@ -1,8 +1,8 @@
 # Index #
-  * [Introduction](GUIWirelessRADIUSSetting#Introduction.md)
-  * [Server IP Address](GUIWirelessRADIUSSetting#Server_IP_Address.md)
-  * [Server Port](GUIWirelessRADIUSSetting#Server_Port.md)
-  * [Connection Secret](GUIWirelessRADIUSSetting#Connection_Secret.md)
+  * [Introduction](GUIWirelessRADIUSSetting#Introduction)
+  * [Server IP Address](GUIWirelessRADIUSSetting#Server_IP_Address)
+  * [Server Port](GUIWirelessRADIUSSetting#Server_Port)
+  * [Connection Secret](GUIWirelessRADIUSSetting#Connection_Secret)
 
 
 ---
@@ -12,7 +12,7 @@
 
 This section allows you to set up additional parameters for authorizing wireless clients through RADIUS server.
 
-For RADIUS to work on your wireless network you need to set the "Authentication Method" in the [Wireless - Interface](GUIWirelessInterface.md) page to "WPA-Enterprise", "WPA2-Enterprise" or "Radius with 802.1x"
+For RADIUS to work on your wireless network you need to set the "Authentication Method" in the [Wireless - Interface](GUIWirelessInterface) page to "WPA-Enterprise", "WPA2-Enterprise" or "Radius with 802.1x"
 
 
 ---

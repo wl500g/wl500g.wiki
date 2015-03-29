@@ -1,7 +1,7 @@
 # Index #
-  * [Introduction](GUIWirelessAccessControl#Introduction.md)
-  * [MAC Access Mode](GUIWirelessAccessControl#MAC_Access_Mode.md)
-  * [Access Control List](GUIWirelessAccessControl#Access_Control_List.md)
+  * [Introduction](GUIWirelessAccessControl#Introduction)
+  * [MAC Access Mode](GUIWirelessAccessControl#MAC_Access_Mode)
+  * [Access Control List](GUIWirelessAccessControl#Access_Control_List)
 
 
 ---

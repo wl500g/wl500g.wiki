@@ -1,18 +1,18 @@
 This is a little how-to on how to set up an IPv6 over IPv4 tunnel via Hurricane Electric.
 
 # Index #
-  * [Introduction](#Introduction.md)
-  * [HE.net IPv6 Tunnel Broeker Registration](#HE.net_IPv6_Tunnel_Broker_Registration.md)
-  * [Adding an IPv6 Tunnel](#Adding_an_IPv6_Tunnel.md)
-  * [Configuring the router](#Configuring_the_router.md)
-    * [View the tunnel information](#View_the_tunnel_information.md)
-    * [Enter the data](#Enter_the_data.md)
-    * [Finished Example](#Finished_Example.md)
-  * [Configuring Clients](#Configuring_Clients.md)
-    * [Windows XP](#Windows_XP.md)
-    * [Windows Vista or 7](#Windows_Vista_or_7.md)
-    * [Linux](#Linux.md)
-  * [Trying out IPv6](#Trying_out_IPv6.md)
+  * [Introduction](#Introduction)
+  * [HE.net IPv6 Tunnel Broeker Registration](#HE.net_IPv6_Tunnel_Broker_Registration)
+  * [Adding an IPv6 Tunnel](#Adding_an_IPv6_Tunnel)
+  * [Configuring the router](#Configuring_the_router)
+    * [View the tunnel information](#View_the_tunnel_information)
+    * [Enter the data](#Enter_the_data)
+    * [Finished Example](#Finished_Example)
+  * [Configuring Clients](#Configuring_Clients)
+    * [Windows XP](#Windows_XP)
+    * [Windows Vista or 7](#Windows_Vista_or_7)
+    * [Linux](#Linux)
+  * [Trying out IPv6](#Trying_out_IPv6)
 
 
 ---
