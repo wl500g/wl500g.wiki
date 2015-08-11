@@ -1,6 +1,5 @@
 ### Detailed revision history ###
-  * [Firmware 1.9.2.7-d source changes](http://code.google.com/p/wl500g/source/list?path=/branches/d/)
-  * [Firmware 1.9.2.7-rtn source changes](http://code.google.com/p/wl500g/source/list?path=/trunk/)
+  * [Firmware 1.9.2.7-rtn source changes](https://github.com/wl500g/wl500g/commits/master)
 
 ### RT-N-1.9.2.7-rtn-`r5066` (2013-04-27) ###
   * kernel
