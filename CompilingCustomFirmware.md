@@ -11,7 +11,7 @@
     * git
 
 ## 2. Download the additional tools/sources ##
-  * Toolchain [hndtools-mipsel-uclibc-4.6.4](http://code.google.com/p/wl500g/downloads/list?can=3&q=hndtools-mipsel-uclibc-4.6.4)
+  * Toolchain [hndtools-mipsel-uclibc-4.6.4](https://github.com/wl500g/toolchain/releases)
 
 ## 3. Unpack the archives and prepare the building tree ##
 
