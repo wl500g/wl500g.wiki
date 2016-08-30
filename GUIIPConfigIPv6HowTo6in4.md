@@ -102,7 +102,7 @@ To do this, you can either make sure your modem responds to ping requests
 Or you can forward all data to your router (DMZ) and enable "Respond Ping Request from WAN" in Internet Firewall -> Basic Config.
 
 ## Finished Example ##
-![http://wl500g.googlecode.com/svn/wiki/GUIIPConfigIPv6HowTo6in4.png](http://wl500g.googlecode.com/svn/wiki/GUIIPConfigIPv6HowTo6in4.png)
+![GUIIPConfigIPv6HowTo6in4.png](GUIIPConfigIPv6HowTo6in4.png)
 
 
 ---
